@@ -6,13 +6,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080f1e">
 <meta name="description" content="Currículo profissional de Marcio Santana — Analista de Infraestrutura Sênior.">
+
 <title>Marcio Santana | Infraestrutura & Segurança</title>
 
 <script>
 try {
   document.documentElement.dataset.theme =
-    localStorage.getItem('cv-theme') === 'light' ? 'light' : 'dark';
-} catch(e) {}
+    localStorage.getItem("cv-theme") === "light"
+      ? "light"
+      : "dark";
+} catch (erro) {}
 </script>
 
 <link rel="stylesheet" href="style.css">
@@ -36,25 +39,14 @@ try {
       MARCIO<span class="accent">.SANTANA</span>
     </a>
 
-    <div class="nav-controls">
-
-      <button type="button"
-              id="theme-toggle"
-              class="theme-toggle"
-              aria-label="Alternar tema">
-        ☀ Modo claro
-      </button>
-
-      <button class="menu-toggle"
-              id="menu-toggle"
-              type="button"
-              aria-label="Abrir menu"
-              aria-controls="menu"
-              aria-expanded="false">
-        ☰
-      </button>
-
-    </div>
+    <button class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menu"
+            aria-controls="menu"
+            aria-expanded="false">
+      ☰
+    </button>
 
     <nav class="menu"
          id="menu"
@@ -62,14 +54,21 @@ try {
 
       <a href="#inicio">Início</a>
       <a href="#sobre">Sobre</a>
-      <a href="#especialidades">Hard Skills</a>
-      <a href="#softskills">Soft Skills</a>
+      <a href="#especialidades">Especialidades</a>
       <a href="#experiencia">Experiência</a>
       <a href="#certificacoes">Certificações</a>
       <a href="#cursos">Cursos</a>
       <a href="#contato">Contato</a>
 
     </nav>
+
+    <button class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Alternar tema"
+            title="Alternar tema">
+      ☀
+    </button>
 
   </div>
 
@@ -86,7 +85,8 @@ try {
     <div class="print-identity">
       <h1>Marcio Santana</h1>
       <p>Analista de Infraestrutura Sênior</p>
-      <p>marcio5903@gmail.com · linkedin.com/in/marciogfsantana/</p>
+      <p>marcio5903@gmail.com</p>
+      <p>linkedin.com/in/marciogfsantana/</p>
     </div>
 
     <p class="eyebrow">
@@ -138,7 +138,7 @@ try {
          id="pdf-link"
          href="curriculo.pdf"
          download>
-        Baixar currículo PDF original ↓
+        Baixar currículo PDF ↓
       </a>
 
       <button class="btn secondary"
@@ -182,175 +182,176 @@ try {
 
 </section>
 
-<!-- HARD SKILLS -->
+<!-- ESPECIALIDADES -->
 
 <section id="especialidades" class="section">
 
   <div class="container">
 
-    <p class="eyebrow">02 / HARD SKILLS</p>
+    <p class="eyebrow">02 / ESPECIALIDADES</p>
 
-    <h2>Hard Skills — Competências técnicas</h2>
+    <h2>Principais competências</h2>
 
-    <div class="cards competency-grid">
+    <div class="cards four">
 
       <article class="skill">
-        <h3>Infraestrutura Microsoft</h3>
+
+        <div class="skill-icon">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="8" height="8"/>
+            <rect x="13" y="3" width="8" height="8"/>
+            <rect x="3" y="13" width="8" height="8"/>
+            <rect x="13" y="13" width="8" height="8"/>
+          </svg>
+
+        </div>
+
+        <h3>Microsoft &amp; Identidade</h3>
+
         <p>
-          Windows Server, Active Directory, AD FS, DNS, DHCP, GPO, IIS, Cluster e Load Balancing.
+          Windows Server, Active Directory, DNS, GPO, serviços de identidade, autenticação e administração de ambientes corporativos.
         </p>
+
       </article>
 
       <article class="skill">
-        <h3>Infraestrutura Linux</h3>
+
+        <div class="skill-icon">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <path d="m7 9 4 3-4 3"/>
+            <path d="M13 16h4"/>
+          </svg>
+
+        </div>
+
+        <h3>Linux</h3>
+
         <p>
-          Linux Server, Shell Script, integração com Active Directory e troubleshooting.
+          Administração de servidores Linux, troubleshooting, integração com Active Directory, shell scripting e automação de rotinas operacionais.
         </p>
+
       </article>
 
       <article class="skill">
+
+        <div class="skill-icon">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6z"/>
+            <path d="m8 12 3 3 5-6"/>
+          </svg>
+
+        </div>
+
         <h3>Segurança da Informação</h3>
+
         <p>
-          Hardening, PKI, AD CS, PAM, MFA, RADIUS, resposta a incidentes e gestão de vulnerabilidades.
+          Hardening, investigação de incidentes, análise de logs, gestão de vulnerabilidades, correções de segurança e proteção de ambientes corporativos.
         </p>
+
       </article>
 
       <article class="skill">
-        <h3>Cloud e Identidade</h3>
-        <p>
-          Azure, Entra ID (Azure AD), Microsoft 365 e Intune.
-        </p>
-      </article>
 
-      <article class="skill">
-        <h3>Virtualização e Storage</h3>
-        <p>
-          VMware, Citrix, Nutanix e NetApp.
-        </p>
-      </article>
+        <div class="skill-icon">
 
-      <article class="skill">
-        <h3>Endpoint e Patch Management</h3>
-        <p>
-          SCCM/MECM, Altiris, Tenable Patch Management e WSUS.
-        </p>
-      </article>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="7" rx="2"/>
+            <rect x="3" y="14" width="18" height="7" rx="2"/>
+            <path d="M7 6.5h.01M7 17.5h.01"/>
+            <path d="M11 6.5h6M11 17.5h6"/>
+          </svg>
 
-      <article class="skill">
-        <h3>Monitoramento e Observabilidade</h3>
-        <p>
-          Zabbix, Grafana, Splunk, análise de logs, métricas e causa raiz.
-        </p>
-      </article>
+        </div>
 
-      <article class="skill">
-        <h3>Automação</h3>
-        <p>
-          PowerShell, Shell Script e automação de rotinas administrativas.
-        </p>
-      </article>
+        <h3>Plataformas &amp; Operações</h3>
 
-      <article class="skill">
-        <h3>Governança e Compliance</h3>
         <p>
-          ITIL, GMUD, RDM, SLA, auditorias e conformidade.
+          Virtualização, monitoramento, gerenciamento de atualizações, sustentação de serviços críticos e gestão de mudanças.
         </p>
-      </article>
 
-      <article class="skill">
-        <h3>Continuidade de Negócios</h3>
-        <p>
-          Disaster Recovery, recuperação de Active Directory e sustentação de ambientes críticos.
-        </p>
       </article>
 
     </div>
 
-  </div>
+    <!-- HARD SKILLS E SOFT SKILLS -->
 
-</section>
+    <div class="competencies">
 
-<!-- SOFT SKILLS -->
+      <div class="competency-group">
 
-<section id="softskills" class="section alt">
+        <h3>Hard Skills</h3>
 
-  <div class="container">
+        <div class="competency-tags">
 
-    <p class="eyebrow">03 / SOFT SKILLS</p>
+          <span>Windows Server</span>
+          <span>Linux</span>
+          <span>Active Directory</span>
+          <span>AD FS</span>
+          <span>Entra ID</span>
+          <span>Microsoft 365</span>
+          <span>Azure</span>
+          <span>Intune</span>
+          <span>PKI / AD CS</span>
+          <span>PAM (Senhasegura)</span>
+          <span>MFA</span>
+          <span>GPO</span>
+          <span>DNS</span>
+          <span>DHCP</span>
+          <span>IIS</span>
+          <span>IPAM</span>
+          <span>RADIUS</span>
+          <span>VMware</span>
+          <span>Citrix</span>
+          <span>Nutanix</span>
+          <span>NetApp</span>
+          <span>SCCM / MECM</span>
+          <span>Altiris</span>
+          <span>Tenable Patch Management</span>
+          <span>WSUS</span>
+          <span>PowerShell</span>
+          <span>Shell Script</span>
+          <span>Zabbix</span>
+          <span>Grafana</span>
+          <span>Splunk</span>
+          <span>Hardening</span>
+          <span>Patch Management</span>
+          <span>Disaster Recovery</span>
+          <span>Troubleshooting</span>
+          <span>ITIL</span>
+          <span>GMUD</span>
+          <span>Compliance</span>
 
-    <h2>Soft Skills — Competências comportamentais</h2>
+        </div>
 
-    <div class="cards competency-grid">
+      </div>
 
-      <article class="skill">
-        <h3>Liderança técnica</h3>
-        <p>
-          Orientação de equipes, apoio aos analistas e compartilhamento de conhecimento.
-        </p>
-      </article>
+      <div class="competency-group">
 
-      <article class="skill">
-        <h3>Pensamento analítico</h3>
-        <p>
-          Investigação de problemas complexos e análise de causa raiz.
-        </p>
-      </article>
+        <h3>Soft Skills</h3>
 
-      <article class="skill">
-        <h3>Comunicação técnica e executiva</h3>
-        <p>
-          Comunicação com equipes técnicas, gestores e áreas de negócio.
-        </p>
-      </article>
+        <div class="competency-tags">
 
-      <article class="skill">
-        <h3>Tomada de decisão</h3>
-        <p>
-          Avaliação de riscos, criticidade e impactos operacionais.
-        </p>
-      </article>
+          <span>Liderança técnica</span>
+          <span>Pensamento analítico</span>
+          <span>Resolução de problemas</span>
+          <span>Comunicação técnica e executiva</span>
+          <span>Trabalho em equipe</span>
+          <span>Tomada de decisão</span>
+          <span>Proatividade</span>
+          <span>Planejamento e organização</span>
+          <span>Gestão de crises</span>
+          <span>Visão de negócio</span>
+          <span>Adaptabilidade</span>
+          <span>Aprendizado contínuo</span>
+          <span>Compartilhamento de conhecimento</span>
 
-      <article class="skill">
-        <h3>Colaboração e trabalho em equipe</h3>
-        <p>
-          Integração entre equipes multidisciplinares e fornecedores.
-        </p>
-      </article>
+        </div>
 
-      <article class="skill">
-        <h3>Proatividade e melhoria contínua</h3>
-        <p>
-          Identificação de oportunidades de melhoria, automação e otimização.
-        </p>
-      </article>
-
-      <article class="skill">
-        <h3>Organização e planejamento</h3>
-        <p>
-          Condução de mudanças, projetos e atividades operacionais.
-        </p>
-      </article>
-
-      <article class="skill">
-        <h3>Gestão de situações críticas</h3>
-        <p>
-          Atuação em incidentes e ambientes de alta criticidade.
-        </p>
-      </article>
-
-      <article class="skill">
-        <h3>Aprendizado contínuo</h3>
-        <p>
-          Desenvolvimento profissional e atualização tecnológica.
-        </p>
-      </article>
-
-      <article class="skill">
-        <h3>Visão de negócio</h3>
-        <p>
-          Alinhamento das soluções tecnológicas às necessidades da organização.
-        </p>
-      </article>
+      </div>
 
     </div>
 
@@ -364,7 +365,7 @@ try {
 
   <div class="container">
 
-    <p class="eyebrow">04 / EXPERIÊNCIA</p>
+    <p class="eyebrow">03 / EXPERIÊNCIA</p>
 
     <h2>Experiência profissional</h2>
 
@@ -780,7 +781,7 @@ try {
 
   <div class="container">
 
-    <p class="eyebrow">05 / FORMAÇÃO</p>
+    <p class="eyebrow">04 / FORMAÇÃO</p>
 
     <h2>Formação e certificações</h2>
 
@@ -880,7 +881,7 @@ try {
 
   <div class="container">
 
-    <p class="eyebrow">06 / APERFEIÇOAMENTO</p>
+    <p class="eyebrow">05 / APERFEIÇOAMENTO</p>
 
     <h2>Cursos e desenvolvimento profissional</h2>
 
@@ -956,7 +957,7 @@ try {
 
   <div class="container">
 
-    <p class="eyebrow">07 / CONTATO</p>
+    <p class="eyebrow">06 / CONTATO</p>
 
     <h2>Vamos conversar?</h2>
 
@@ -1009,48 +1010,64 @@ try {
 
 /* MODO CLARO E ESCURO */
 
-const themeToggle = document.getElementById('theme-toggle');
+const themeButton = document.getElementById("theme-toggle");
 
-function applyTheme(theme) {
+function aplicarTema(tema) {
 
-  document.documentElement.dataset.theme = theme;
+  document.documentElement.dataset.theme = tema;
 
-  themeToggle.textContent =
-    theme === 'light' ? '☾ Modo escuro' : '☀ Modo claro';
+  themeButton.textContent =
+    tema === "light" ? "☾" : "☀";
 
-  themeToggle.setAttribute(
-    'aria-pressed',
-    String(theme === 'light')
+  themeButton.title =
+    tema === "light"
+      ? "Ativar modo escuro"
+      : "Ativar modo claro";
+
+  themeButton.setAttribute(
+    "aria-label",
+    themeButton.title
   );
 
-  document.querySelector('meta[name="theme-color"]').content =
-    theme === 'light' ? '#f8fafc' : '#080f1e';
+  themeButton.setAttribute(
+    "aria-pressed",
+    String(tema === "light")
+  );
+
+  document.querySelector('meta[name="theme-color"]')
+    .setAttribute(
+      "content",
+      tema === "light" ? "#f8fafc" : "#080f1e"
+    );
 
 }
 
-applyTheme(document.documentElement.dataset.theme || 'dark');
+aplicarTema(
+  document.documentElement.dataset.theme || "dark"
+);
 
-themeToggle.addEventListener('click', () => {
+themeButton.addEventListener("click", function () {
 
-  const theme =
-    document.documentElement.dataset.theme === 'light'
-      ? 'dark'
-      : 'light';
+  const temaAtual =
+    document.documentElement.dataset.theme;
 
-  applyTheme(theme);
+  const novoTema =
+    temaAtual === "light" ? "dark" : "light";
+
+  aplicarTema(novoTema);
 
   try {
-    localStorage.setItem('cv-theme', theme);
-  } catch(e) {}
+    localStorage.setItem("cv-theme", novoTema);
+  } catch (erro) {}
 
 });
 
 /* IMPRESSÃO E PDF */
 
-document.getElementById('print-cv').addEventListener(
-  'click',
-  () => window.print()
-);
+document.getElementById("print-cv")
+  .addEventListener("click", function () {
+    window.print();
+  });
 
 /* ANO DO RODAPÉ */
 
